@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.omersk845.shadowbreaker",
+        "sha256_cert_fingerprints": ["58:1D:BD:8B:80:58:83:3B:6D:DC:9E:2A:70:F6:54:E5:72:09:60:58:84:F7:80:43:1B:CB:E6:54:37:DB:2B:C1"]
+      }
+    }]
